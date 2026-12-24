@@ -10,8 +10,11 @@
   <a href="https://github.com/alirezz2030" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-alirezz2030-black?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="mailto:" target="_blank">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="https://instagram.com/sayhellotoalireza" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-sayhellotoalireza-purple?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://t.me/sayhellotoalireza" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-sayhellotoalireza-blue?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
 </p>
 
@@ -87,6 +90,12 @@ I'm actively looking for opportunities in **Data Analysis, Machine Learning, and
   </a>
   <a href="https://github.com/alirezz2030" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/sayhellotoalireza" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Follow-purple?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://t.me/sayhellotoalireza" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-Message-blue?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
 </p>
 

@@ -71,10 +71,9 @@ I enjoy turning raw data into meaningful insights, building end-to-end analytica
 
 ---
 
-## 📈 GitHub Stats
+## 📊 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alirezz2030&show_icons=true&theme=tokyonight&hide_border=true" alt="Ali's GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alirezz2030&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 

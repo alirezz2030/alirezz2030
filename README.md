@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/NarimanNamjo" target="_blank">
+  <a href="https://www.www.linkedin.com/in/narimannamjo" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-NarimanNamjo-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/alirezz2030" target="_blank">
@@ -85,7 +85,7 @@ I enjoy turning raw data into meaningful insights, building end-to-end analytica
 I'm actively looking for opportunities in **Data Analysis, Machine Learning, and Computer Vision**. If you'd like to collaborate, discuss a project, or just connect — feel free to reach out!
 
 <p align="center">
-  <a href="https://linkedin.com/in/NarimanNamjo" target="_blank">
+  <a href="https://www.www.linkedin.com/in/narimannamjo" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/alirezz2030" target="_blank">
@@ -104,3 +104,4 @@ I'm actively looking for opportunities in **Data Analysis, Machine Learning, and
 <p align="center">
   <i>Thanks for visiting my profile! 🚀</i>
 </p>
+

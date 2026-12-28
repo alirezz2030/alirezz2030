@@ -29,8 +29,8 @@ I'm **Ali**, a data analyst with a **Python & Django** background. I build end-t
 <td width="50%" valign="top">
 <sub><b>01 · DELIVERY ANALYTICS</b></sub><br>
 <h3><a href="https://github.com/alirezz2030/olist-delivery-risk">Olist Delivery Risk</a></h3>
-Route-level view of late deliveries across 96,470 delivered Olist orders, separating carrier-leg delays from seller handoff misses.<br><br>
-<code>6.77% late</code> <code>R$1.15M GMV at risk</code> <code>R$202.9k addressable</code><br><br>
+Route-level view of late deliveries across 96,470 delivered Olist orders, separating carrier-leg delays from seller handoff misses. A 10-route pilot has an in-sample upper bound of R$202.9k excess late GMV (routes picked as the worst).<br><br>
+<code>6.77% late</code> <code>R$1.15M GMV at risk</code> <code>≤R$202.9k pilot upside</code> <code>95% CI R$176.8k–R$232.0k</code><br><br>
 <sub>DuckDB · SQL · Python · Jupyter</sub>
 </td>
 <td width="50%" valign="top">

@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/narimannamjo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/alirezz2030"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/sayhellotoalireza/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://t.me/sayhellotoalireza"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
@@ -15,13 +14,13 @@ I'm **Ali**, a data analyst with a **Python & Django** background. I build end-t
 
 - 🔭 **Currently:** building a portfolio of end-to-end analytics projects
 - 🧪 **Focus:** SQL analytics, customer & retention analytics, delivery risk, and business intelligence
-- 🌱 **Growing into:** machine learning and computer vision
-- 💼 **Open to:** Data Analyst, Junior ML Engineer, and Computer Vision roles
+- 💼 **Open to:** **Data Analyst** roles
+- 🌱 **Growing into:** machine learning and computer vision — building toward Junior ML Engineer and Computer Vision roles
 
 ## 🚀 Featured work
 
 <p>
-  <sub>Six projects, end to end — business question, data, analysis, and a decision.</sub>
+  <sub>Six end-to-end analytics projects — the core of my Data Analyst portfolio.</sub>
 </p>
 
 <table>
@@ -109,7 +108,7 @@ Real UCI Online Retail II customer cohorts plus a transparent synthetic methods 
 ## 🤝 Let's connect
 
 <p align="center">
-  I'm open to <b>Data Analyst</b>, <b>Junior ML Engineer</b> and <b>Computer Vision</b> opportunities — or a good conversation about data.
+  I'm open to <b>Data Analyst</b> opportunities — with machine learning and computer vision as areas I'm growing into — or a good conversation about data.
 </p>
 
 <p align="center">

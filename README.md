@@ -66,11 +66,11 @@ What drives churn in the real IBM Telco dataset — and where a retention team s
 <sub>Python · pandas · statsmodels · Jupyter</sub>
 </td>
 <td width="50%" valign="top">
-<sub><b>06 · COHORT ANALYTICS · SYNTHETIC DEMO</b></sub><br>
+<sub><b>06 · COHORT ANALYTICS</b></sub><br>
 <h3><a href="https://github.com/alirezz2030/cohort-customer-analysis">Cohort &amp; Retention Analysis</a></h3>
-A transparent synthetic-data methods demo: monthly retention heatmaps, fixed-window LTV, drop-off analysis and second-purchase timing.<br><br>
-<code>17 cohorts</code> <code>synthetic data</code> <code>live on Binder</code><br><br>
-<sub>Python · pandas · Jupyter · Binder</sub>
+Real UCI Online Retail II customer cohorts plus a transparent synthetic methods demo: monthly activity heatmaps, fixed 90-day LTV, drop-off analysis and second-purchase timing.<br><br>
+<code>25 cohorts</code> <code>5,878 customers</code> <code>£16.21M net</code> <code><a href="https://colab.research.google.com/github/alirezz2030/cohort-customer-analysis/blob/main/notebooks/01_cohort_retention_analysis.ipynb">Open in Colab</a></code><br><br>
+<sub>Python · pandas · Jupyter · Colab</sub>
 </td>
 </tr>
 </table>

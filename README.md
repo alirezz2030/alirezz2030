@@ -69,7 +69,7 @@ What drives churn in the real IBM Telco dataset — and where a retention team s
 <sub><b>06 · COHORT ANALYTICS · SYNTHETIC DEMO</b></sub><br>
 <h3><a href="https://github.com/alirezz2030/cohort-customer-analysis">Cohort &amp; Retention Analysis</a></h3>
 A transparent synthetic-data methods demo: monthly retention heatmaps, fixed-window LTV, drop-off analysis and second-purchase timing.<br><br>
-<code>17 cohorts</code> <code>500 customers</code> <code>synthetic data</code> <code>Binder live demo</code><br><br>
+<code>17 cohorts</code> <code>synthetic data</code> <code>live on Binder</code><br><br>
 <sub>Python · pandas · Jupyter · Binder</sub>
 </td>
 </tr>
@@ -77,18 +77,33 @@ A transparent synthetic-data methods demo: monthly retention heatmaps, fixed-win
 
 ## 🧰 Toolbox
 
-| | |
-|---|---|
-| **Languages & query** | Python · SQL (PostgreSQL, DuckDB, SQLite) · Django · HTML/CSS |
-| **Analysis & statistics** | pandas · NumPy · SciPy · statsmodels · scikit-learn · Matplotlib · Seaborn · Jupyter |
-| **BI & reporting** | Power BI · DAX · Power Query · Excel |
-| **Tools & workflow** | Git · GitHub · Docker · pytest · VS Code · PyCharm |
-| **Exploring** | OpenCV · TensorFlow · PyTorch |
+<table width="100%">
+<tr>
+<td><b>Languages &amp; query</b></td>
+<td>Python · SQL (PostgreSQL, DuckDB, SQLite) · Django · HTML/CSS</td>
+</tr>
+<tr>
+<td><b>Analysis &amp; statistics</b></td>
+<td>pandas · NumPy · SciPy · statsmodels · scikit-learn · Matplotlib · Seaborn · Jupyter</td>
+</tr>
+<tr>
+<td><b>BI &amp; reporting</b></td>
+<td>Power BI · DAX · Power Query · Excel</td>
+</tr>
+<tr>
+<td><b>Tools &amp; workflow</b></td>
+<td>Git · GitHub · Docker · pytest · VS Code · PyCharm</td>
+</tr>
+<tr>
+<td><b>Exploring</b></td>
+<td>OpenCV · TensorFlow · PyTorch</td>
+</tr>
+</table>
 
 ## 📈 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alirezz2030&bg_color=0D1424&color=C9D1E1&line=818CF8&point=22D3EE&area=true&area_color=818CF8&title_color=67E8F9&hide_border=true&radius=12" width="100%" alt="Ali's GitHub contribution activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alirezz2030&bg_color=0D1424&color=C9D1E1&line=818CF8&point=22D3EE&area=true&area_color=818CF8&title_color=67E8F9&hide_border=true&radius=12" width="100%" alt="Ali's GitHub contribution activity graph" />
 </p>
 
 ## 🤝 Let's connect

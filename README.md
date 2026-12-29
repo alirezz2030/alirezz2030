@@ -51,8 +51,8 @@ A real PBIX/PBIP report on a synthetic Superstore-style sample: three report pag
 <td width="50%" valign="top">
 <sub><b>04 · CUSTOMER ANALYTICS</b></sub><br>
 <h3><a href="https://github.com/alirezz2030/rfm-customer-segmentation">RFM Customer Segmentation</a></h3>
-Real UCI Online Retail II data: 5,836 customers scored on recency, frequency and monetary value, with a randomized holdout pilot design for win-back.<br><br>
-<code>5,836 customers</code> <code>£16.35M scored</code> <code>holdout pilot design</code><br><br>
+Real UCI Online Retail II product lines: 5,831 customers scored on recency, frequency and monetary value, with concentration checks and a randomized holdout pilot design for win-back.<br><br>
+<code>5,831 customers</code> <code>£16.28M scored</code> <code>holdout pilot design</code><br><br>
 <sub>Python · pandas · SciPy · statsmodels · Jupyter</sub>
 </td>
 </tr>
